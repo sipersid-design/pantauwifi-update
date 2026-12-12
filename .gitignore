@@ -1,0 +1,19 @@
+# Jangan pernah commit source/signing ke repo rilis publik ini.
+*.jks
+*.keystore
+keystore.properties
+local.properties
+*.keystore.properties
+*.pem
+*.key
+.gradle/
+.idea/
+build/
+app/
+src/
+gradle/
+gradlew
+gradlew.bat
+settings.gradle*
+build.gradle*
+ إلي
