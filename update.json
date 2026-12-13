@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "1.27",
-  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.27/PantauWiFi-1.27-release.apk",
+  "versionCode": 29,
+  "versionName": "1.28",
+  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.28/PantauWiFi-1.28-release.apk",
   "notes": "- Tombol download update langsung mengunduh APK di aplikasi, ada progress-nya\n- Kalau download gagal, otomatis dibuka di browser\n- Cek Update manual selalu memunculkan dialog update\n- Kata unduh diganti download",
   "required": false
 }
