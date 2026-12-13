@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "1.26",
-  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.26/PantauWiFi-1.26-release.apk",
-  "notes": "- Hitung mundur uji coba berjalan real-time\n- Bahasa aplikasi lebih santai dan mudah dipahami\n- Bagian dukungan QRIS dihapus karena fitur Pro sudah tersedia",
+  "versionCode": 28,
+  "versionName": "1.27",
+  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.27/PantauWiFi-1.27-release.apk",
+  "notes": "- Tombol download update langsung mengunduh APK di aplikasi, ada progress-nya\n- Kalau download gagal, otomatis dibuka di browser\n- Cek Update manual selalu memunculkan dialog update\n- Kata unduh diganti download",
   "required": false
 }
