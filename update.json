@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "1.28",
-  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.28/PantauWiFi-1.28-release.apk",
-  "notes": "- Tombol download update langsung mengunduh APK di aplikasi, ada progress-nya\n- Kalau download gagal, otomatis dibuka di browser\n- Cek Update manual selalu memunculkan dialog update\n- Kata unduh diganti download",
+  "versionCode": 30,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.0/PantauWiFi-1.0-release.apk",
+  "notes": "- Rilis awal Pantau WiFi 1.0\n- Hitung mundur uji coba Pro berjalan real-time\n- Bahasa aplikasi lebih santai dan mudah dipahami\n- Cek update langsung dari aplikasi: download APK + progress, lalu Android minta izin pasang\n- Bagian dukungan QRIS dihapus; QRIS pembayaran Pro tetap ada",
   "required": false
 }
