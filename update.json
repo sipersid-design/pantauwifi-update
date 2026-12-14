@@ -1,7 +1,7 @@
 {
-    "versionCode":  33,
-    "versionName":  "1.0",
-    "apkUrl":  "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.0/PantauWiFi-1.0-release.apk",
-    "notes":  "- Build final Pantau WiFi 1.0 (kode 33)\n- Layout tombol cepat, kartu Router, dan header Diagnostik rapi di ukuran tampilan besar\n- Label Restart/Buka Admin tidak terpotong\n- Teks Device yang tersambung + Test kecepatan\n- Nomor WA dobel di dialog Pro dihapus\n- Perbaikan login dan pemantauan router FiberHome, Huawei, dan ZTE",
-    "required":  false
+  "versionCode": 34,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.0/PantauWiFi-1.0-release.apk",
+  "notes": "- Aktivasi Pro lebih aman: kode dicek server sekali, setelah aktif Pro tetap jalan offline\n- Kode aktivasi dari build sebelumnya tidak berlaku; hubungi penjual kalau perlu kode baru\n- Uji coba Pro 24 jam tetap seperti biasa\n- Perbaikan layout ukuran tampilan besar tetap ada",
+  "required": false
 }
