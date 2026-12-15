@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "1.1.1",
-  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.1.1/PantauWiFi-1.1.1-release.apk",
-  "notes": "- Perbaikan bug: pilihan band saat Atur WiFi sekarang tampil benar (2.4 GHz / 5 GHz)\n- Judul dialog WiFi dirapikan jadi \"Atur WiFi\"\n- Termasuk perubahan v1.1: Refresh, Atur WiFi, dan keterangan WiFi lebih jelas",
+  "versionCode": 37,
+  "versionName": "1.1.2",
+  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.1.2/PantauWiFi-1.1.2-release.apk",
+  "notes": "- Laporan masalah sekarang minta cerita singkat dulu (boleh kosong)\n- Ada file ringkasan: keluhan, versi app/HP, profil, mode koneksi, hasil login/router, dan daftar lampiran\n- Bagian yang gagal disiapkan sekarang dilaporkan jelas (mis. snapshot router gagal)\n- Tetap lewat WhatsApp/app share, tanpa server dan tanpa password/token/kode aktivasi",
   "required": false
 }
