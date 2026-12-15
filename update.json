@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.0/PantauWiFi-1.0-release.apk",
-  "notes": "- Aktivasi Pro lebih aman: kode dicek server sekali, setelah aktif Pro tetap jalan offline\n- Kode aktivasi dari build sebelumnya tidak berlaku; hubungi penjual kalau perlu kode baru\n- Uji coba Pro 24 jam tetap seperti biasa\n- Perbaikan layout ukuran tampilan besar tetap ada",
+  "versionCode": 35,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.1/PantauWiFi-1.1-release.apk",
+  "notes": "- Tombol \"Muat ulang\" sekarang jadi \"Refresh\"\n- Tombol \"Ganti WiFi\" jadi \"Atur WiFi\" (atur nama & sandi WiFi)\n- Kalau router punya 2 band, sekarang bisa pilih 2.4 GHz atau 5 GHz dulu sebelum mengubah\n- Keterangan WiFi dibuat lebih jelas",
   "required": false
 }
