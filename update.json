@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "1.1.3",
-  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.1.3/PantauWiFi-1.1.3-release.apk",
-  "notes": "- Laporan masalah nggak pakai form cerita lagi; kronologi diisi otomatis dari log dan kondisi aplikasi\n- Ringkasan laporan lebih detail: aktivitas/error terakhir, endpoint, WiFi, MAC filter, jadwal blokir, ping terakhir\n- Tombol Screenshot di beranda dan Pengaturan; screenshot ikut otomatis ke laporan berikutnya\n- Ada indikator \"Nyiapin laporan\" saat paket dikumpulkan supaya delay lebih jelas",
+  "versionCode": 39,
+  "versionName": "1.1.4",
+  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.1.4/PantauWiFi-1.1.4-release.apk",
+  "notes": "- Teks laporan WhatsApp sekarang ikut memuat ringkasan otomatis: versi app, HP/Android, endpoint, reachable/login, error, aktivitas terakhir, dan jumlah lampiran\n- Semua laporan, dengan atau tanpa screenshot, dibungkus 1 file ZIP supaya WhatsApp tidak berantakan dan tidak ada lampiran yang terbuang\n- Tombol screenshot pindah ke header atas supaya bisa dipakai dari Beranda, Perangkat, Riwayat, dan Pengaturan\n- Detail lengkap tetap ada di ringkasan.txt",
   "required": false
 }
