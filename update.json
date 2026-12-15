@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.1/PantauWiFi-1.1-release.apk",
-  "notes": "- Tombol \"Muat ulang\" sekarang jadi \"Refresh\"\n- Tombol \"Ganti WiFi\" jadi \"Atur WiFi\" (atur nama & sandi WiFi)\n- Kalau router punya 2 band, sekarang bisa pilih 2.4 GHz atau 5 GHz dulu sebelum mengubah\n- Keterangan WiFi dibuat lebih jelas",
+  "versionCode": 36,
+  "versionName": "1.1.1",
+  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.1.1/PantauWiFi-1.1.1-release.apk",
+  "notes": "- Perbaikan bug: pilihan band saat Atur WiFi sekarang tampil benar (2.4 GHz / 5 GHz)\n- Judul dialog WiFi dirapikan jadi \"Atur WiFi\"\n- Termasuk perubahan v1.1: Refresh, Atur WiFi, dan keterangan WiFi lebih jelas",
   "required": false
 }
