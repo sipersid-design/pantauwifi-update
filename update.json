@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "1.1.2",
-  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.1.2/PantauWiFi-1.1.2-release.apk",
-  "notes": "- Laporan masalah sekarang minta cerita singkat dulu (boleh kosong)\n- Ada file ringkasan: keluhan, versi app/HP, profil, mode koneksi, hasil login/router, dan daftar lampiran\n- Bagian yang gagal disiapkan sekarang dilaporkan jelas (mis. snapshot router gagal)\n- Tetap lewat WhatsApp/app share, tanpa server dan tanpa password/token/kode aktivasi",
+  "versionCode": 38,
+  "versionName": "1.1.3",
+  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.1.3/PantauWiFi-1.1.3-release.apk",
+  "notes": "- Laporan masalah nggak pakai form cerita lagi; kronologi diisi otomatis dari log dan kondisi aplikasi\n- Ringkasan laporan lebih detail: aktivitas/error terakhir, endpoint, WiFi, MAC filter, jadwal blokir, ping terakhir\n- Tombol Screenshot di beranda dan Pengaturan; screenshot ikut otomatis ke laporan berikutnya\n- Ada indikator \"Nyiapin laporan\" saat paket dikumpulkan supaya delay lebih jelas",
   "required": false
 }
