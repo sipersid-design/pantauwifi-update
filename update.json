@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "1.1.4",
-  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.1.4/PantauWiFi-1.1.4-release.apk",
-  "notes": "- Teks laporan WhatsApp sekarang ikut memuat ringkasan otomatis: versi app, HP/Android, endpoint, reachable/login, error, aktivitas terakhir, dan jumlah lampiran\n- Semua laporan, dengan atau tanpa screenshot, dibungkus 1 file ZIP supaya WhatsApp tidak berantakan dan tidak ada lampiran yang terbuang\n- Tombol screenshot pindah ke header atas supaya bisa dipakai dari Beranda, Perangkat, Riwayat, dan Pengaturan\n- Detail lengkap tetap ada di ringkasan.txt",
+  "versionCode": 40,
+  "versionName": "1.1.5",
+  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.1.5/PantauWiFi-1.1.5-release.apk",
+  "notes": "Pemantauan lebih jelas\n- Indikator sinyal dan nilai RSSI perangkat diperbarui otomatis\n- Penyempurnaan pengujian ping, Speedtest, dan riwayat hasil\n- Data optik RX/TX, suhu modem, dan IP WAN ditampilkan jika tersedia dari router\n- Status blokir Wi-Fi 2,4 GHz dan 5 GHz diverifikasi lebih jelas\n- Pemulihan refresh ZTE ditingkatkan agar koneksi sementara tidak membuat aplikasi salah menganggap sesi login berakhir\n- Laporan kendala dikemas dalam satu ZIP berisi log dan diagnostik yang sudah disaring\nCatatan ZTE F672Y: HP pengelola dapat kehilangan koneksi Wi-Fi sesaat saat aturan diterapkan. Aplikasi menunggu router pulih sebelum memperbarui status.",
   "required": false
 }
