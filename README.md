@@ -64,7 +64,7 @@ Catatan rilis 1.1.5 (code54):
 - Audit paket laporan ZIP: metadata perangkat/aplikasi lengkap dan cuplikan respons router mentah yang disamarkan.
 - Penguatan penyaringan header `Set-Cookie`, `Cookie`, dan `Authorization` pada diagnostik.
 
-Kanal pembaruan dalam aplikasi membaca [`update.json`](https://raw.githubusercontent.com/sipersid-design/pantauwifi-update/main/update.json) dari repo `pantauwifi-update`. Riwayat perubahan lengkap ada di [`CHANGELOG.md`](CHANGELOG.md).
+Kanal pembaruan dalam aplikasi membaca [`update.json`](https://raw.githubusercontent.com/sipersid-design/pantauwifi-update/main/update.json) dari repo `pantauwifi-update`.
 
 ## Pengembangan
 
