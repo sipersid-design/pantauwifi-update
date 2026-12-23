@@ -1,7 +1,8 @@
 {
-  "versionCode": 42,
+  "versionCode": 55,
   "versionName": "1.1.5",
-  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.1.5/PantauWiFi-1.1.5-release.apk",
-  "notes": "- Ping & Speedtest: pemilihan server dan pengukuran ping disempurnakan. Speedtest bisa dibatalkan, dan hasilnya tersimpan di Riwayat.\n- Perangkat: bar sinyal menampilkan nilai dBm dan diperbarui otomatis saat halaman Beranda atau Perangkat aktif. Status blokir diperiksa ulang dari data router.\n- Tampilan: susunan Beranda, Perangkat, dan Riwayat dirapikan. Speedtest tidak lagi tampil ganda; informasi router dan diagnostik dikumpulkan di Perangkat.\n- Status router & WiFi: uptime ditulis lengkap, status restart kembali mengikuti kondisi router, dan perubahan WiFi diperiksa ulang setelah dikirim.\n- Optik modem: RX, TX, dan suhu ditampilkan terpisah bila router menyediakan datanya. Nilai redaman tidak dibuat-buat saat router tidak melaporkannya.\n- Laporan masalah: hasil aksi dan diagnostik dicatat lebih lengkap; password, token, dan cookie disaring sebelum laporan dibagikan.\n- Notifikasi: status router memakai kalimat yang lebih jelas, termasuk saat router tidak merespons dua pemeriksaan berturut-turut.\n- Pembaruan aplikasi: tautan unduhan dibuka lewat browser, lalu pemasangan dikonfirmasi melalui Android.",
+  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.1.5-code55/PantauWiFi-1.1.5-release.apk",
+  "sha256": "3658d265d871be44de848bf2567d2f9c9e9826f4d52d733e705dc5cae84c3077",
+  "notes": "Pembaruan dalam aplikasi: unduh APK dan verifikasi SHA-256 sebelum pemasangan; unduhan lewat browser tetap tersedia.\nSpeedtest berjalan setelah tombol ditekan dan hasilnya dapat ditutup.\nData optik: pembacaan ZTE F672Y dan suhu FiberHome diperbaiki pada firmware yang menyediakan datanya.\nLaporan diagnostik: metadata dan cuplikan respons router disertakan dengan penyaringan data sensitif.",
   "required": false
 }
