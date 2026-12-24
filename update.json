@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "1.1.5",
-  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.1.5-code55/PantauWiFi-1.1.5-release.apk",
-  "sha256": "3658d265d871be44de848bf2567d2f9c9e9826f4d52d733e705dc5cae84c3077",
-  "notes": "Pembaruan dalam aplikasi: unduh APK dan verifikasi SHA-256 sebelum pemasangan; unduhan lewat browser tetap tersedia.\nSpeedtest berjalan setelah tombol ditekan dan hasilnya dapat ditutup.\nData optik: pembacaan ZTE F672Y dan suhu FiberHome diperbaiki pada firmware yang menyediakan datanya.\nLaporan diagnostik: metadata dan cuplikan respons router disertakan dengan penyaringan data sensitif.",
-  "required": false
+  "versionCode": 60,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.2-code60/PantauWiFi-1.2-release.apk",
+  "notes": "Pantau WiFi 1.2: pembaruan pemantauan, perangkat, dan diagnosis jaringan.",
+  "required": false,
+  "sha256": "ca3b15ba7bcd69e4733cb1bcb30398475db03611dedb72e9247390f63d4dd4516"
 }
