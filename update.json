@@ -4,5 +4,5 @@
   "apkUrl": "https://github.com/sipersid-design/pantauwifi-update/releases/download/v1.2-code60/PantauWiFi-1.2-release.apk",
   "notes": "Pantau WiFi 1.2: pembaruan pemantauan, perangkat, dan diagnosis jaringan.",
   "required": false,
-  "sha256": "ca3b15ba7bcd69e4733cb1bcb30398475db03611dedb72e9247390f63d4dd4516"
+  "sha256": "ca3b15ba7bcd69e4733cb1cb30398475db03611dedb72e9247390f63d4dd4516"
 }
